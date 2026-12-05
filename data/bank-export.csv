@@ -1,0 +1,6 @@
+row_id,origin,event_id,account,usd,value_date,posting_date,transfer,cleared,currency
+R1,cedarbank,B801,operating,46000,2026-05-15,2026-05-15,,yes,USD
+P1,cedarbank,B802,operating,-38000,2026-05-23,2026-05-23,,yes,USD
+X1,cedarbank,B806,operating,-12000,2026-05-31,2026-06-01,T91,yes,USD
+X2,cedarbank,B807,reserve,12000,2026-05-31,2026-06-01,T91,yes,USD
+J1,cedarbank,B808,operating,7000,2026-06-01,2026-06-01,,yes,USD

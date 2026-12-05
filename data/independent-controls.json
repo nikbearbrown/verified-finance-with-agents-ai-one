@@ -1,0 +1,79 @@
+{
+  "as_of": "2026-06-01T00:00:00",
+  "date_semantics": "May by value date; end exclusive",
+  "opening": {
+    "operating": 104000,
+    "reserve": 16000
+  },
+  "closing": {
+    "operating": 100000,
+    "reserve": 28000
+  },
+  "expected_transfer": "T91",
+  "base": {
+    "event_keys": [
+      [
+        "cedarbank",
+        "operating",
+        "B801"
+      ],
+      [
+        "cedarbank",
+        "operating",
+        "B802"
+      ],
+      [
+        "cedarbank",
+        "operating",
+        "B806"
+      ],
+      [
+        "cedarbank",
+        "reserve",
+        "B807"
+      ]
+    ],
+    "operating_gross": [
+      46000,
+      50000
+    ]
+  },
+  "extended": {
+    "event_keys": [
+      [
+        "cedarbank",
+        "operating",
+        "B801"
+      ],
+      [
+        "cedarbank",
+        "operating",
+        "B802"
+      ],
+      [
+        "cedarbank",
+        "operating",
+        "B806"
+      ],
+      [
+        "cedarbank",
+        "reserve",
+        "B807"
+      ],
+      [
+        "cedarbank",
+        "operating",
+        "B804"
+      ],
+      [
+        "cedarbank",
+        "operating",
+        "B805"
+      ]
+    ],
+    "operating_gross": [
+      54000,
+      58000
+    ]
+  }
+}
